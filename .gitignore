@@ -1,0 +1,23 @@
+# Runtime state and generated catalog
+/state/
+/anisette-servers.json
+/*.log
+
+# Downloaded binaries (fetched automatically by the scripts)
+/bin/
+/cloudflared.exe
+
+# Optional local sign-in fix binaries (not redistributed in Git)
+/fix-20970/*.ipa
+/fix-20970/iloader*/
+/fix-20970/*.exe
+/fix-20970/*.download
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.swp
+.vscode/
+.idea/

@@ -1,0 +1,20 @@
+{
+  "appleAuth" : {
+    "appIDKey" : "ba2ec180e6ca6e6c6a542255453b24d6e6e5b2be0cc48bc1b0d8ad64cfe0228f",
+    "userAgent" : "AuthKit/1 (Macintosh; OS X 10.15.7; 19H15)"
+  },
+  "developerServices" : {
+    "clientID" : "XABBG36SBA",
+    "protocolVersion" : "QH65B2",
+    "servicesProtocolVersion" : "v1",
+    "userAgent" : "Xcode"
+  },
+  "grandSlam" : {
+    "authApp" : "com.apple.gs.xcode.auth",
+    "clientAppName" : "Xcode",
+    "clientBundleID" : "com.apple.dt.Xcode",
+    "headerVersion" : "1.0.1",
+    "service" : "iCloud",
+    "userAgent" : "AuthKit/1 (Macintosh; OS X 10.15.7; 19H15) (com.apple.dt.Xcode/12.0)"
+  }
+}
